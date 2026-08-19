@@ -27,6 +27,12 @@ docker-compose down -v
 # ----------------------------
 # 3️⃣ Ejecutar comandos Django
 # ----------------------------
+# Entrar a un contenedor web
+docker-compose exec web bash
+
+#Ejecutar un comando sin entrar al contenedor
+docker-compose exec web bash -c "cd apps && python ../manage.py startapp users"
+
 # Ejecutar en un contenedor temporal
 docker-compose run web python manage.py <comando>
 

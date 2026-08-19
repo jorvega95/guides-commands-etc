@@ -22,7 +22,7 @@ wip:        Work in Progress, trabajo en progreso (no listo para producción).
 # Ejemplos de commits
 feat: agregar pantalla de login
 fix: corregir validación de email
-docs: actualizar README con instrucciones de setup
+docs: actualizar README con instrucciones de setupb
 style: aplicar formato Prettier a todos los archivos
 refactor: extraer lógica de pagos a un servicio independiente
 perf: optimizar query de usuarios
